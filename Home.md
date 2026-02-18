@@ -19,7 +19,8 @@ Soy estudiante de Ingeniería de Sistemas, actualmente me encuentro en 7mo semes
 ![Chepe](https://github.com/user-attachments/assets/5e9cfd99-38ff-4b77-ae56-a356021cd943)
 
 - Andres Raba Bolanos:
-
+Soy estudiante de Ingeniería de sistemas de séptimo semestre, me gusta programar, me interesa mucho el tema de aprender un nuevo lenguaje de programación para Android, también me gusta el futbol y soy hincha del Barcelona.
+<img src="https://github.com/user-attachments/assets/66b2c2d3-776b-4e9a-99a9-37ae7f3ee564?raw=true" width="150">
 
 
 ---
