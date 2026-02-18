@@ -22,7 +22,7 @@ Soy estudiante de Ingeniería de sistemas de séptimo semestre, me gusta program
 <img src="https://github.com/user-attachments/assets/66b2c2d3-776b-4e9a-99a9-37ae7f3ee564?raw=true" width="150">
 
 
----
+
 
 ## Descripción del Proyecto
 
