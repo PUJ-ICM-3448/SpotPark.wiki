@@ -1,0 +1,26 @@
+# Entregables
+
+## Presentación de la Propuesta
+
+[Descargar presentación](LINK_RAW_PDF)
+
+## Historias de Usuario
+
+<img width="1920" height="1080" alt="12" src="https://github.com/user-attachments/assets/784a93e8-291b-4ade-9b77-9e7bee079c7f" />
+<img width="1920" height="1080" alt="11" src="https://github.com/user-attachments/assets/5c161bf8-1d85-4d84-9b02-0c9432360dcc" />
+<img width="1920" height="1080" alt="10" src="https://github.com/user-attachments/assets/4f4995ec-225b-4644-aade-d03c7a7d789d" />
+<img width="1920" height="1080" alt="9" src="https://github.com/user-attachments/assets/668a2e6c-54d1-4a1d-8524-ee7a1df5989d" />
+<img width="1920" height="1080" alt="8" src="https://github.com/user-attachments/assets/a7e21b8f-f3d0-44ce-a29c-185f2c86f89a" />
+<img width="1920" height="1080" alt="7" src="https://github.com/user-attachments/assets/3a658cd4-b5b3-4c95-a4de-4e2184ffe758" />
+<img width="1920" height="1080" alt="6" src="https://github.com/user-attachments/assets/461861d9-669a-46b5-b433-2f8a4eba8ba2" />
+<img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/3e13d1d3-6f69-4142-ba9f-ad325dc4fc56" />
+
+
+
+## Diagrama de Clases
+
+<img width="1920" height="1080" alt="13" src="https://github.com/user-attachments/assets/8151d159-c470-4a78-a28d-1509df763622" />
+
+## Diagrama Canvas 
+
+<img width="574" height="424" alt="Canvas" src="https://github.com/user-attachments/assets/9cb685d5-3d77-45ec-9197-291c674077c0" />
