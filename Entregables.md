@@ -8,6 +8,8 @@ La propuesta contempla una arquitectura cliente-servidor, apoyada en un backend 
 
 En esta fase inicial se presentan los diagramas de casos de uso, historias de usuario y el modelo de clases, los cuales definen la estructura y el alcance funcional del sistema. 
 
+Aqui se encuentra la presentación con todo lo que se encuentra en este documento: https://www.canva.com/design/DAHAxqc0TEc/BRI-I71_ObP-oUy-7ceHiw/edit?utm_content=DAHAxqc0TEc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ## Historias de Usuario
 
 <img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/3e13d1d3-6f69-4142-ba9f-ad325dc4fc56" />
