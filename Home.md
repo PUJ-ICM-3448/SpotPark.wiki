@@ -12,6 +12,8 @@ Soy estudiante de Ingeniería de Sistemas de 7mo semestre, con experiencia en de
 
 - Daniel Julian Diaz : 
 - Jose Manuel Guerrero Lopez:
+Soy estudiante de Ingeniería de Sistemas, actualmente me encuentro en 7mo semestre, me gusta mucho el tema de bases de datos, como pasa tiempos tengo jugar videojuegos e ir al estadio al ver al equipo del cual soy hincha y es Millonarios.
+
 - Andres Raba Bolanos:
 
 
