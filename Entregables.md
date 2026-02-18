@@ -2,7 +2,11 @@
 
 ## Presentación de la Propuesta
 
-[Descargar presentación](LINK_RAW_PDF)
+Este proyecto consiste en el desarrollo de una aplicación móvil multiusuario orientada a resolver una problemática específica mediante el uso de tecnologías modernas y recursos nativos del dispositivo. La solución integrará funcionalidades como autenticación de usuarios, consumo de servicios externos mediante API REST, uso de GPS y mapas, notificaciones y acceso a componentes de hardware del dispositivo.
+
+La propuesta contempla una arquitectura cliente-servidor, apoyada en un backend para la gestión de datos y autenticación, garantizando seguridad, escalabilidad y una experiencia de usuario eficiente.
+
+En esta fase inicial se presentan los diagramas de casos de uso, historias de usuario y el modelo de clases, los cuales definen la estructura y el alcance funcional del sistema. 
 
 ## Historias de Usuario
 
