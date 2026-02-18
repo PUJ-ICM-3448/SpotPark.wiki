@@ -18,8 +18,10 @@ Soy estudiante de Ingeniería de Sistemas, actualmente me encuentro en 7mo semes
 <img src="https://github.com/user-attachments/assets/3a2d164d-b260-440f-9c66-6f6c56e8a249?raw=true" width="150">
 
 - Andres Raba Bolanos:
-Soy estudiante de Ingeniería de sistemas de séptimo semestre, me gusta programar, me interesa mucho el tema de aprender un nuevo lenguaje de programación para Android.
+Soy estudiante de Ingeniería de sistemas de séptimo semestre, me gusta programar, me interesa mucho el tema de aprender un nuevo lenguaje de programación para Android, también me gusta el futbol y soy hincha del Barcelona.
 <img src="https://github.com/user-attachments/assets/66b2c2d3-776b-4e9a-99a9-37ae7f3ee564?raw=true" width="150">
+
+
 ---
 
 ## Descripción del Proyecto
