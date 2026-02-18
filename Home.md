@@ -8,7 +8,8 @@ Equipo 1 – Los Pro-gramadores
 
 - César Santiago Canro Cabra:
 Soy estudiante de Ingeniería de Sistemas de 7mo semestre, con experiencia en desarrollo web, con ganas de aprender de esta clase de desarrollo movil,me gusta el futbol, y soy hincha del Manchester United.
-![alt](url)
+![IMG_5976](https://github.com/user-attachments/assets/bbee3ad7-3705-4c96-bcf2-47a99b51ddbe)
+
 - Daniel Julian Diaz Riano: 
 - Jose Guerrero Lopez:
 - Andres Raba Bolanos:
