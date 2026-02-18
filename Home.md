@@ -10,7 +10,7 @@ Equipo 1 – Los Pro-gramadores
 Soy estudiante de Ingeniería de Sistemas de 7mo semestre, con experiencia en desarrollo web, con ganas de aprender de esta clase de desarrollo movil,me gusta el futbol, y soy hincha del Manchester United.
 <img src="https://github.com/user-attachments/assets/812c5e59-31c8-4a5b-93ed-7d74e22b2370?raw=true" width="150">
 
-- Daniel Julian Diaz Riano: 
+- Daniel Julian Diaz : 
 - Jose Guerrero Lopez:
 - Andres Raba Bolanos:
 
