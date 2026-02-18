@@ -19,7 +19,7 @@ Soy estudiante de Ingeniería de Sistemas, actualmente me encuentro en 7mo semes
 
 - Andres Raba Bolanos:
 Soy estudiante de Ingeniería de sistemas de séptimo semestre, me gusta programar, me interesa mucho el tema de aprender un nuevo lenguaje de programación para Android.
-<img src="https://github.com/user-attachments/assets/66b2c2d3-776b-4e9a-99a9-37ae7f3ee564?raw=true" widht="150">
+<img src="https://github.com/user-attachments/assets/66b2c2d3-776b-4e9a-99a9-37ae7f3ee564?raw=true" width="150">
 ---
 
 ## Descripción del Proyecto
