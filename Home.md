@@ -11,7 +11,8 @@ Soy estudiante de Ingeniería de Sistemas de 7mo semestre, con experiencia en de
 <img src="https://github.com/user-attachments/assets/812c5e59-31c8-4a5b-93ed-7d74e22b2370?raw=true" width="150">
 
 - Daniel Julian Diaz : Soy una persona enfocada y comprometida con lo que hago. Cuando algo me importa —ya sea un proyecto, una exposición o una meta personal— me esfuerzo por hacerlo bien y entenderlo a fondo. Me considero analítico, responsable y alguien que siempre busca mejorar. También valoro mucho mis relaciones y las cosas que realmente me importan.
-<img src="[URL_DE_MOVIL](https://github.com/user-attachments/assets/5ee0d1a0-2991-489d-9e3b-76f10c510332) ?raw=true" width="150">
+<img src="(https://github.com/user-attachments/assets/7209f801-50a3-4afb-ae87-bbb1bd849568)
+?raw=true" width="150">
 
 - Jose Manuel Guerrero Lopez:
 Soy estudiante de Ingeniería de Sistemas, actualmente me encuentro en 7mo semestre, me gusta mucho el tema de bases de datos, como pasa tiempos tengo jugar videojuegos e ir al estadio al ver al equipo del cual soy hincha y es Millonarios.
