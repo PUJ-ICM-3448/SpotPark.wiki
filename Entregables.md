@@ -21,7 +21,7 @@ Aqui se encuentra la presentación con todo lo que se encuentra en este document
 <img width="1920" height="1080" alt="7" src="https://github.com/user-attachments/assets/3a658cd4-b5b3-4c95-a4de-4e2184ffe758" />
 <img width="1920" height="1080" alt="6" src="https://github.com/user-attachments/assets/461861d9-669a-46b5-b433-2f8a4eba8ba2" />
 
-#Diagrama de casos de uso
+##Diagrama de casos de uso
 
 <img width="638" height="447" alt="image" src="https://github.com/user-attachments/assets/65fe83d3-6188-42fe-8f99-4bac00eff7be" />
 
