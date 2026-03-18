@@ -32,3 +32,7 @@ Aqui se encuentra la presentación con todo lo que se encuentra en este document
 ## Diagrama Canvas 
 
 <img width="574" height="424" alt="Canvas" src="https://github.com/user-attachments/assets/9cb685d5-3d77-45ec-9197-291c674077c0" />
+
+#Entrega Del Proyecto #1 
+
+Link del Canva con todo completo: https://www.canva.com/design/DAHDvliwkh0/a__brU0fb2Nfr-cjPoidfg/edit?utm_content=DAHDvliwkh0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
